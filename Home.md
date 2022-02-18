@@ -3,7 +3,8 @@ The HUBERT project is an attempt at using Intel’s HLS tools to demonstrate the
 The current state of the code base is very limited in scope. There are two main repositories that are used in the development of this project
 
 I-BERT-for-HUBERT: The python implementation of I-BERT. This repo is a modified version of the original I-BERT repo that facilitates testing and has scripts for exporting data from the middle of the program. The test suite is GLUE but we only use the MNLI subtest to generate data. https://github.com/DeanKamen/I-BERT-for-HUBERT 
-OpenCL-HUBERT: the C++ translation of the python code that is used to implement I-BERT in HLS. This is what the Intel HLS compiler compiles. Only quantact and softmax are implemented PROPERLY at the time of writing this. This repo has the matrix math library https://github.com/DeanKamen/OpenCL-HUBERT 
+OpenCL-HUBERT: the C++ translation of the python code that is used to implement I-BERT in HLS. This is what the Intel HLS compiler compiles. Only quantact and softmax are implemented PROPERLY at the time of writing this. This repo has the matrix math library https://github.com/DeanKamen/OpenCL-HUBERT.
+An old and un-compile-able version of this project can be found at: https://github.com/DeanKamen/HUBERT. This hass all layers implemented but using dynamic memory allocation and the such (illegal in HLS).
 
 
 ## Important files in the I-BERT-for-HUBERT repository:
